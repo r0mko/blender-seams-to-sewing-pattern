@@ -317,6 +317,7 @@ class Seams_To_SewingPattern(Operator):
         bpy.context.scene.tool_settings.transform_pivot_point = previous_pivot
 
         obj["S2S_UVtoWORLDscale"] = area_ratio
+        obj["S2S_FaceGroupCount"] = len(faceGroups)
 
         function_wrapper.do_update_edit_mesh(me)
         bpy.ops.mesh.select_all(action='SELECT')
